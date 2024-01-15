@@ -1,0 +1,2 @@
+Welcome to the Sales-Data-Analysis wiki!
+This is a report analyzing a sales dashboard that provides an overview of the sales and revenue generated in a gadget store. The analysis was conducted using Excel and compared with the results obtained from the PowerBI Visualization tool. The report highlights the best-selling products and their sales performance, as well as the best and worst-selling products. The report also includes insights on the most successful periods for sales.
